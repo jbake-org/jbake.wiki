@@ -1,8 +1,8 @@
-# Plugin System
+= Plugin System
 
 This is an initial draft for building a plugin system, and describes the plugin system at a high level.
 
-## Features
+== Features
 
 The plugin system should have at least the following features:
 
