@@ -7,7 +7,7 @@ This document describes the current roadmap of JBake, or as far as is clear righ
 Features:
 * ...
 
-## 2.6 ?
+## 2.6 _Needed?_
 
 Features:
 * ...
