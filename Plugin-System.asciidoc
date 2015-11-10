@@ -22,3 +22,7 @@ Initial idea is to have a number of plugin interfaces each one defines the hook 
 Each plugin interface will define the relevant method signature for that hook point and will include a context that will provide the plugin class with access to elements such as the Content Store that are relevant at that point.
 
 ServiceLoader could be used to locate and execute each plugin, so plugins could be added by placing them on the classpath or in the /lib or even /plugin folder.
+
+== Considerations
+
+Maybe need to consider order of execution of multiple plugins for same plugin interface?
