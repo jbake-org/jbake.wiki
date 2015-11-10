@@ -15,9 +15,12 @@ Features:
 
 == 3.0
 
-JBake 3.0 will be new, incompatible version of JBake, running on Java 8.
+JBake 3.0 will be new, incompatible version of JBake, running on Java 8. 
+
+NOTE: Before starting on the 3.0 version, some code has to be cleaned up, an inconsistent styling needs to be fixed. This might break forks of JBake, so contributors might need to re-fork(?) their own copy.
 
 Features:
 
 * Java 8
+* Gradle
 * Plugin hooks
