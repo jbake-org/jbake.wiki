@@ -2,4 +2,4 @@
 
 Welcome to the jbake wiki!
 
-Plugin-System[Test]
+https://github.com/jbake-org/jbake/wiki/Plugin-System[Plugin System]
