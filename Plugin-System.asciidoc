@@ -9,3 +9,7 @@ The plugin system should have at least the following features:
 * Being able to retrieve content from external sources (DBs, REST services, etc)
 * Being able to manipulate the markdown/asciidoc/html? after processing is done.
 * Be simple to use
+
+== Use cases
+
+* Retrieve data from a database an populate (part of) the template with that.
