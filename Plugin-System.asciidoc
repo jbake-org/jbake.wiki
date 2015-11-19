@@ -14,6 +14,7 @@ The plugin system should have at least the following features:
 == Use cases
 
 * Retrieve data from a database an populate (part of) the template with that.
+* Generate Maven reports like Maven site plugin (https://github.com/ingenieux/jbake-maven-plugin/issues/14)
 
 == Implementation
 
