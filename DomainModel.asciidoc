@@ -1,0 +1,18 @@
+= JBake Domain Model
+Ioan Eugen Stan <ieugen@netdava.com>
+
+This document describes the JBake Domain Model. You will find here all the concepts relevant for static website generation and the relationship between them. 
+This document should name the concepts used in the application and create a vocabulary that developers and users can use to describe how features should work. 
+
+.Concepts
+Project:: A website build with `jbake`. Projects in jbake contain `templates`, `content`, `assets` and `data`. Final users of jbake will write `content` and `data` most of the time. Designers and website developers will write `templates` and `assets`. Jbake will take all that information and generate static websites.
+
+Template:: A file/document written in a supported template language used to style, layout a piece of `content` and generate an HTML page.
+
+Content:: A piece of information that people wish to put on the web. Content and templates are used to generate the final HTML pages. 
+
+Assets:: Static files needed to style and make the web pages work. This includes CSS, JavaScript, fonts, small images, etc. If you have big assets like movies or big images, it is recommended to host them using another platform. You can treat them as assets but it is not efficient.
+
+Data:: Structured data (CSV, JSON) that can bu used in templates. This type of information is something that can be updated easily by end customers. For examples: product prices or product information that changes once a month or so. Support for `data` is currently in planning.
+
+
