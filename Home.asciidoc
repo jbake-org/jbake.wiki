@@ -4,3 +4,4 @@
 
 * https://github.com/jbake-org/jbake/wiki/Plugin-System[Plugin System]
 * https://github.com/jbake-org/jbake/wiki/Roadmap[Roadmap]
+* https://github.com/jbake-org/jbake/wiki/DomainModel[Jbake Domain Model]
